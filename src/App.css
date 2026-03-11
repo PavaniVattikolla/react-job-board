@@ -1,0 +1,34 @@
+.App {
+  text-align: center;
+}
+
+nav {
+  padding: 1rem;
+  background: #eee;
+}
+
+.job-card {
+  border: 1px solid #ccc;
+  margin: 0.5rem;
+  padding: 0.5rem;
+}
+
+.grid-view {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.grid-view .job-card {
+  width: calc(33% - 1rem);
+}
+
+.list-view {
+  display: block;
+}
+
+.filters-panel {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+}
+

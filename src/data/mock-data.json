@@ -1,0 +1,249 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Senior Frontend Developer",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Remote",
+      "salary": 150000,
+      "experienceLevel": "Senior",
+      "skills": ["React", "TypeScript", "GraphQL"],
+      "postedDate": "2023-10-26T10:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Junior Backend Engineer",
+      "companyId": 2,
+      "location": "San Francisco, CA",
+      "jobType": "Remote",
+      "salary": 90000,
+      "experienceLevel": "Junior",
+      "skills": ["Node", "Express", "MongoDB"],
+      "postedDate": "2023-11-02T12:00:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Full Stack Developer",
+      "companyId": 1,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 120000,
+      "experienceLevel": "Mid",
+      "skills": ["React", "Node", "TypeScript"],
+      "postedDate": "2023-12-15T09:30:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Data Scientist",
+      "companyId": 2,
+      "location": "Boston, MA",
+      "jobType": "Onsite",
+      "salary": 130000,
+      "experienceLevel": "Senior",
+      "skills": ["Python", "TensorFlow", "SQL"],
+      "postedDate": "2024-01-10T08:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "UX Designer",
+      "companyId": 1,
+      "location": "Austin, TX",
+      "jobType": "Hybrid",
+      "salary": 85000,
+      "experienceLevel": "Junior",
+      "skills": ["Figma", "Sketch", "User Research"],
+      "postedDate": "2024-02-01T11:15:00Z"
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "companyId": 2,
+      "location": "Seattle, WA",
+      "jobType": "Remote",
+      "salary": 140000,
+      "experienceLevel": "Senior",
+      "skills": ["AWS", "Docker", "Kubernetes"],
+      "postedDate": "2024-02-20T14:45:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Product Manager",
+      "companyId": 1,
+      "location": "Chicago, IL",
+      "jobType": "Onsite",
+      "salary": 125000,
+      "experienceLevel": "Mid",
+      "skills": ["Roadmapping", "Agile", "Communication"],
+      "postedDate": "2024-03-05T10:30:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Mobile App Developer",
+      "companyId": 2,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 110000,
+      "experienceLevel": "Mid",
+      "skills": ["React Native", "TypeScript", "APIs"],
+      "postedDate": "2024-03-15T13:00:00Z"
+    },
+    {
+      "id": 9,
+      "title": "QA Engineer",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Hybrid",
+      "salary": 80000,
+      "experienceLevel": "Junior",
+      "skills": ["Selenium", "Java", "Test Automation"],
+      "postedDate": "2024-04-01T09:00:00Z"
+    },
+    {
+      "id": 10,
+      "title": "Backend Developer",
+      "companyId": 2,
+      "location": "Los Angeles, CA",
+      "jobType": "Onsite",
+      "salary": 100000,
+      "experienceLevel": "Mid",
+      "skills": ["Java", "Spring", "SQL"],
+      "postedDate": "2024-04-20T15:30:00Z"
+    },
+    {
+      "id": 11,
+      "title": "Frontend Engineer",
+      "companyId": 1,
+      "location": "San Diego, CA",
+      "jobType": "Remote",
+      "salary": 115000,
+      "experienceLevel": "Mid",
+      "skills": ["Vue", "JavaScript", "CSS"],
+      "postedDate": "2024-05-05T16:45:00Z"
+    },
+    {
+      "id": 12,
+      "title": "Graphic Designer",
+      "companyId": 2,
+      "location": "Miami, FL",
+      "jobType": "Hybrid",
+      "salary": 70000,
+      "experienceLevel": "Junior",
+      "skills": ["Illustrator", "Photoshop", "Creativity"],
+      "postedDate": "2024-05-18T12:00:00Z"
+    },
+    {
+      "id": 13,
+      "title": "Systems Analyst",
+      "companyId": 1,
+      "location": "Denver, CO",
+      "jobType": "Onsite",
+      "salary": 95000,
+      "experienceLevel": "Mid",
+      "skills": ["UML", "SQL", "Communication"],
+      "postedDate": "2024-06-01T09:30:00Z"
+    },
+    {
+      "id": 14,
+      "title": "Cybersecurity Specialist",
+      "companyId": 2,
+      "location": "Remote",
+      "jobType": "Remote",
+      "salary": 145000,
+      "experienceLevel": "Senior",
+      "skills": ["Network Security", "Python", "Compliance"],
+      "postedDate": "2024-06-15T11:00:00Z"
+    },
+    {
+      "id": 15,
+      "title": "Database Administrator",
+      "companyId": 1,
+      "location": "Austin, TX",
+      "jobType": "Hybrid",
+      "salary": 105000,
+      "experienceLevel": "Mid",
+      "skills": ["SQL", "Performance Tuning", "Backups"],
+      "postedDate": "2024-07-01T14:20:00Z"
+    },
+    {
+      "id": 16,
+      "title": "AI Engineer",
+      "companyId": 2,
+      "location": "Palo Alto, CA",
+      "jobType": "Onsite",
+      "salary": 160000,
+      "experienceLevel": "Senior",
+      "skills": ["Python", "Machine Learning", "TensorFlow"],
+      "postedDate": "2024-07-20T10:50:00Z"
+    },
+    {
+      "id": 17,
+      "title": "Marketing Specialist",
+      "companyId": 1,
+      "location": "Chicago, IL",
+      "jobType": "Remote",
+      "salary": 75000,
+      "experienceLevel": "Junior",
+      "skills": ["SEO", "Content", "Analytics"],
+      "postedDate": "2024-08-01T13:15:00Z"
+    },
+    {
+      "id": 18,
+      "title": "Technical Writer",
+      "companyId": 2,
+      "location": "Seattle, WA",
+      "jobType": "Hybrid",
+      "salary": 80000,
+      "experienceLevel": "Mid",
+      "skills": ["Documentation", "Markdown", "Communication"],
+      "postedDate": "2024-08-15T09:45:00Z"
+    },
+    {
+      "id": 19,
+      "title": "IT Support Specialist",
+      "companyId": 1,
+      "location": "New York, NY",
+      "jobType": "Onsite",
+      "salary": 60000,
+      "experienceLevel": "Junior",
+      "skills": ["Troubleshooting", "Customer Service", "Hardware"],
+      "postedDate": "2024-09-01T08:30:00Z"
+    },
+    {
+      "id": 20,
+      "title": "QA Analyst",
+      "companyId": 2,
+      "location": "Los Angeles, CA",
+      "jobType": "Remote",
+      "salary": 85000,
+      "experienceLevel": "Junior",
+      "skills": ["Testing", "Python", "Automation"],
+      "postedDate": "2024-09-15T15:00:00Z"
+    },
+    {
+      "id": 21,
+      "title": "Cloud Architect",
+      "companyId": 1,
+      "location": "San Francisco, CA",
+      "jobType": "Remote",
+      "salary": 170000,
+      "experienceLevel": "Senior",
+      "skills": ["AWS", "Azure", "Architecture"],
+      "postedDate": "2024-10-01T11:25:00Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "name": "Tech Solutions Inc.",
+      "size": "1000+",
+      "description": "A leading provider of innovative tech solutions."
+    },
+    {
+      "id": 2,
+      "name": "Innovate Labs LLC",
+      "size": "500-1000",
+      "description": "A startup focused on cutting-edge applications."
+    }
+  ]
+}
